@@ -1,14 +1,18 @@
-# Resonator — TCG Banlist Checker
+# Resonator V5 — Master Duel vs TCG
 
-[Site GitHub Pages](https://mohamed25100.github.io/resonator-deck/)
+[Consulter le site](https://mohamed25100.github.io/resonator-deck/)
 
-Collection de 55 cartes : 40 Main Deck et 15 Extra Deck. Recherche anglaise, suivi physique local, liste TCG et contrôle des quantités via YGOPRODeck. Les données sont mises en cache 24 heures si le navigateur le permet.
+Deux versions du Main Deck (40 cartes chacune), Extra Deck commun (15 cartes).
 
-## Installation
-Remplacer index.html et README.md à la racine du dépôt. Activer GitHub Pages depuis main / root. Aucun serveur nécessaire.
+| Carte | Master Duel | TCG |
+|---|---:|---:|
+| Triple Tactics Talent | 1 | 0 |
+| Maxx "C" | 1 | 0 |
+| Waboku | 1 | 0 |
+| Effect Veiler | 1 | 3 |
+| Ash Blossom & Joyous Spring | 2 | 3 |
 
-## Limites
-Internet nécessaire. Les éditions physiques sont estimées à partir des codes de sets ; un statut inconnu ne signifie pas autorisé. Vérifier les noms, les dates de sortie et la [liste officielle Konami](https://www.yugioh-card.com/eu/play/forbidden-and-limited-list/) avant un tournoi. Les données et images proviennent de YGOPRODeck. Site non officiel.
+Sélectionner la version, comparer les listes, filtrer les restrictions TCG et suivre les cartes physiques. La collection est stockée localement et partagée entre versions. Les données YGOPRODeck sont indicatives ; vérifier la liste officielle Konami avant un tournoi. Le contrôle TCG ne valide pas la légalité Master Duel.
 
-## V4 — Matching TCG
-Ouvrir Matching TCG pour comparer les cartes du deck à la banlist. Filtrer les correspondances, les dépassements, les statuts inconnus ou toutes les cartes. Les filtres de statut, de deck et de recherche se combinent. Les quantités à retirer sont calculées uniquement pour les statuts connus. Le matching utilise le nom anglais normalisé et, si disponible, l’identifiant API. Les cartes non reconnues restent à vérifier. La collection locale V2/V3 est conservée.
+## Déploiement
+Remplacer index.html et README.md à la racine du dépôt GitHub Pages. Connexion Internet nécessaire pour les données et images.
