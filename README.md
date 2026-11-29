@@ -1,6 +1,6 @@
 # 🔥 Resonator Deck — Yu-Gi-Oh!
 
-Site web personnel pour consulter mon Main Deck Resonator / Red Dragon Archfiend de 40 cartes.
+Site web personnel pour consulter mon deck Resonator / Red Dragon Archfiend de 55 cartes.
 
 ## Fonctionnalités
 
@@ -9,6 +9,10 @@ Site web personnel pour consulter mon Main Deck Resonator / Red Dragon Archfiend
 - Consultation des effets et agrandissement des cartes.
 - Interface sombre adaptée aux ordinateurs et smartphones.
 
+- Filtres Main Deck / Extra Deck et cartes à trouver.
+- Suivi des exemplaires physiques avec les boutons + et −, sauvegardé localement dans le navigateur (non partagé entre appareils).
+- Master Duel : Saison 59 — Platinum Tier 3.
+
 ## Composition du deck
 
 | Catégorie | Nombre |
@@ -16,7 +20,11 @@ Site web personnel pour consulter mon Main Deck Resonator / Red Dragon Archfiend
 | Monstres | 23 |
 | Magies | 11 |
 | Pièges | 6 |
-| **Total** | **40** |
+| Main Deck | 40 |
+| Fusion | 2 |
+| Synchro | 13 |
+| Extra Deck | 15 |
+| **Total** | **55** |
 
 ## Installation
 
@@ -26,7 +34,7 @@ Site web personnel pour consulter mon Main Deck Resonator / Red Dragon Archfiend
 4. Choisir **Deploy from a branch**, puis `main` et `/ (root)`.
 5. Cliquer sur **Save** et attendre le déploiement.
 
-Le site sera accessible à l'adresse `https://TON-PSEUDO.github.io/resonator-deck/` (remplacer `TON-PSEUDO` par son identifiant GitHub).
+Le site sera accessible à l'adresse `https://trade25100.github.io/resonator-deck/`.
 
 ## Utilisation locale
 
@@ -37,3 +45,7 @@ Ouvrir `index.html` dans un navigateur. Une connexion Internet est nécessaire p
 - HTML, CSS et JavaScript.
 - Données et illustrations : [YGOPRODeck API](https://ygoprodeck.com/api-guide/).
 - Yu-Gi-Oh! et ses illustrations appartiennent à leurs ayants droit. Projet personnel non officiel, sans affiliation avec Konami.
+
+## Tournoi physique
+
+Vérifier la disponibilité des cartes et la liste des cartes interdites ou limitées du format du tournoi. Les noms fournis sont conservés ; certaines illustrations peuvent être indisponibles dans l’API.
