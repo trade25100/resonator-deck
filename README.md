@@ -1,51 +1,14 @@
-# 🔥 Resonator Deck — Yu-Gi-Oh!
+# Resonator — TCG Banlist Checker
 
-Site web personnel pour consulter mon deck Resonator / Red Dragon Archfiend de 55 cartes.
+[Site GitHub Pages](https://mohamed25100.github.io/resonator-deck/)
 
-## Fonctionnalités
-
-- Galerie des cartes avec illustrations et quantités.
-- Recherche par nom et filtres par catégorie.
-- Consultation des effets et agrandissement des cartes.
-- Interface sombre adaptée aux ordinateurs et smartphones.
-
-- Filtres Main Deck / Extra Deck et cartes à trouver.
-- Suivi des exemplaires physiques avec les boutons + et −, sauvegardé localement dans le navigateur (non partagé entre appareils).
-- Master Duel : Saison 59 — Platinum Tier 3.
-
-## Composition du deck
-
-| Catégorie | Nombre |
-| --- | ---: |
-| Monstres | 23 |
-| Magies | 11 |
-| Pièges | 6 |
-| Main Deck | 40 |
-| Fusion | 2 |
-| Synchro | 13 |
-| Extra Deck | 15 |
-| **Total** | **55** |
+Collection de 55 cartes : 40 Main Deck et 15 Extra Deck. Recherche anglaise, suivi physique local, liste TCG et contrôle des quantités via YGOPRODeck. Les données sont mises en cache 24 heures si le navigateur le permet.
 
 ## Installation
+Remplacer index.html et README.md à la racine du dépôt. Activer GitHub Pages depuis main / root. Aucun serveur nécessaire.
 
-1. Créer un dépôt GitHub public nommé `resonator-deck`.
-2. Ajouter `index.html` et `README.md` à la racine du dépôt.
-3. Ouvrir **Settings → Pages**.
-4. Choisir **Deploy from a branch**, puis `main` et `/ (root)`.
-5. Cliquer sur **Save** et attendre le déploiement.
+## Limites
+Internet nécessaire. Les éditions physiques sont estimées à partir des codes de sets ; un statut inconnu ne signifie pas autorisé. Vérifier les noms, les dates de sortie et la [liste officielle Konami](https://www.yugioh-card.com/eu/play/forbidden-and-limited-list/) avant un tournoi. Les données et images proviennent de YGOPRODeck. Site non officiel.
 
-Le site sera accessible à l'adresse `https://trade25100.github.io/resonator-deck/`.
-
-## Utilisation locale
-
-Ouvrir `index.html` dans un navigateur. Une connexion Internet est nécessaire pour récupérer les données et illustrations des cartes.
-
-## Technologies et crédits
-
-- HTML, CSS et JavaScript.
-- Données et illustrations : [YGOPRODeck API](https://ygoprodeck.com/api-guide/).
-- Yu-Gi-Oh! et ses illustrations appartiennent à leurs ayants droit. Projet personnel non officiel, sans affiliation avec Konami.
-
-## Tournoi physique
-
-Vérifier la disponibilité des cartes et la liste des cartes interdites ou limitées du format du tournoi. Les noms fournis sont conservés ; certaines illustrations peuvent être indisponibles dans l’API.
+## V4 — Matching TCG
+Ouvrir Matching TCG pour comparer les cartes du deck à la banlist. Filtrer les correspondances, les dépassements, les statuts inconnus ou toutes les cartes. Les filtres de statut, de deck et de recherche se combinent. Les quantités à retirer sont calculées uniquement pour les statuts connus. Le matching utilise le nom anglais normalisé et, si disponible, l’identifiant API. Les cartes non reconnues restent à vérifier. La collection locale V2/V3 est conservée.
